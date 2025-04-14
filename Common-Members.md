@@ -1,6 +1,6 @@
 # QAxContainer
 
-| Class              | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class              | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_    | X | X | X | X |   |   |   |   |   |
 | QAxBase            | X | X | X | X |   |   |   |   |   |
@@ -12,7 +12,7 @@
 
 # Qt3DAnimation
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -20,7 +20,7 @@
 
 # Qt3DCore
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -28,7 +28,7 @@
 
 # Qt3DExtras
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -36,7 +36,7 @@
 
 # Qt3DInput
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -44,7 +44,7 @@
 
 # Qt3DLogic
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -52,7 +52,7 @@
 
 # Qt3DRender
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -60,7 +60,7 @@
 
 # QtAxContainer
 
-| Class              | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class              | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_    |   |   |   |   | X | X | X | X | X |
 | QAxBase            |   |   |   |   | X | X | X | X | X |
@@ -77,7 +77,7 @@
 
 # QtBluetooth
 
-| Class                           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                 | X | X | X | X |   |   |   |   | X |
 | QBluetooth                      | X | X | X | X |   |   |   |   | X |
@@ -108,7 +108,7 @@
 
 # QtCharts
 
-| Class                       | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                       | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_             |   |   |   |   | X | X | X | X | X |
 | QAbstractAxis               |   |   |   |   |   |   |   |   | X |
@@ -169,7 +169,7 @@
 
 # QtConcurrent
 
-| Class                 | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                 | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_       |   |   |   |   | X | X | X | X | X |
 | QFutureQString        |   |   |   |   |   | X | X | X | X |
@@ -181,7 +181,7 @@
 
 # QtCore
 
-| Class                           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                 | X | X | X | X | X | X | X | X | X |
 | ClassInfo                       |   |   |   |   | X | X | X | X | X |
@@ -513,7 +513,7 @@
 
 # QtDBus
 
-| Class                      | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                      | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_            | X | X | X | X |   |   |   |   | X |
 | QDBus                      | X | X | X | X |   |   |   |   | X |
@@ -542,7 +542,7 @@
 
 # QtDataVisualization
 
-| Class                      | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                      | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_            |   |   |   |   | X | X | X | X | X |
 | Q3DBars                    |   |   |   |   |   |   |   |   | X |
@@ -586,7 +586,7 @@
 
 # QtDesigner
 
-| Class                                    | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                                    | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                          | X | X | X | X |   |   |   |   | X |
 | QAbstractExtensionFactory                | X | X | X | X |   |   |   |   | X |
@@ -623,7 +623,7 @@
 
 # QtGui
 
-| Class                            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                  | X | X | X | X | X | X | X | X | X |
 | QAbstractFileIconProvider        |   |   |   | X |   |   |   |   | X |
@@ -864,7 +864,7 @@
 
 # QtHelp
 
-| Class                     | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                     | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_           | X | X | X | X | X | X | X | X | X |
 | QCompressedHelpInfo       | X | X | X | X |   | X | X | X | X |
@@ -888,7 +888,7 @@
 
 # QtHttpServer
 
-| Class                     | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                     | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_           |   |   |   |   |   |   |   |   | X |
 | QAbstractHttpServer       |   |   |   |   |   |   |   |   | X |
@@ -903,7 +903,7 @@
 
 # QtLocation
 
-| Class                        | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                        | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_              | X | X | X |   | X | X | X | X | X |
 | QGeoCodeReply                | X | X | X |   | X | X | X | X | X |
@@ -953,7 +953,7 @@
 
 # QtMultimedia
 
-| Class                                  | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                                  | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                        | X | X | X | X | X | X | X | X | X |
 | QAbstractAudioDeviceInfo               |   |   |   |   | X | X | X | X |   |
@@ -1066,7 +1066,7 @@
 
 # QtMultimediaWidgets
 
-| Class               | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class               | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_     | X | X | X | X | X | X | X | X | X |
 | QCameraViewfinder   | X | X | X |   | X | X | X | X |   |
@@ -1077,7 +1077,7 @@
 
 # QtNetwork
 
-| Class                         | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                         | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_               | X | X | X | X | X | X | X | X | X |
 | QAbstractNetworkCache         | X | X | X | X | X | X | X | X | X |
@@ -1143,7 +1143,7 @@
 
 # QtNetworkAuth
 
-| Class                        | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                        | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_              | X |   |   |   |   |   |   |   | X |
 | QAbstractOAuth               | X |   |   |   |   |   |   |   | X |
@@ -1158,7 +1158,7 @@
 
 # QtNfc
 
-| Class                     | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                     | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_           | X | X | X | X |   |   |   |   | X |
 | QIntList                  |   |   |   |   |   |   |   |   | X |
@@ -1177,7 +1177,7 @@
 
 # QtOpenGL
 
-| Class                              | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                              | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                    | X | X | X | X | X | X | X | X | X |
 | QAbstractOpenGLFunctions           |   |   |   | X |   |   |   |   | X |
@@ -1239,7 +1239,7 @@
 
 # QtOpenGLFunctions
 
-| Class                              | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                              | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                    |   |   |   |   | X | X | X | X |   |
 | QOpenGLFunctions_1_0               |   |   |   |   | X | X | X | X |   |
@@ -1271,7 +1271,7 @@
 
 # QtOpenGLWidgets
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   | X |   |   |   |   | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -1279,7 +1279,7 @@
 
 # QtPdf
 
-| Class                     | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                     | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_           |   |   |   | X |   |   |   |   | X |
 | QIntList                  |   |   |   |   |   |   |   |   | X |
@@ -1295,7 +1295,7 @@
 
 # QtPdfWidgets
 
-| Class            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_  |   |   |   | X |   |   |   |   | X |
 | QIntList         |   |   |   |   |   |   |   |   | X |
@@ -1304,7 +1304,7 @@
 
 # QtPositioning
 
-| Class                         | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                         | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_               | X | X | X | X | X | X | X | X | X |
 | QGeoAddress                   | X | X | X | X | X | X | X | X | X |
@@ -1328,7 +1328,7 @@
 
 # QtPrintSupport
 
-| Class                | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_      | X | X | X | X | X | X | X | X | X |
 | QAbstractPrintDialog | X | X | X | X | X | X | X | X | X |
@@ -1343,7 +1343,7 @@
 
 # QtQml
 
-| Class                            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                  | X | X | X | X | X | X | X | X | X |
 | ListProperty                     |   |   |   |   | X | X | X | X | X |
@@ -1413,7 +1413,7 @@
 
 # QtQuick
 
-| Class                               | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                               | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                     | X | X | X | X | X | X | X | X | X |
 | QIntList                            |   |   |   |   |   |   |   |   | X |
@@ -1466,7 +1466,7 @@
 
 # QtQuick3D
 
-| Class               | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class               | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_     |   | X | X | X |   |   |   |   | X |
 | QIntList            |   |   |   |   |   |   |   |   | X |
@@ -1478,7 +1478,7 @@
 
 # QtQuickControls2
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   |   | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -1486,7 +1486,7 @@
 
 # QtQuickWidgets
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ | X | X | X | X | X | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -1494,7 +1494,7 @@
 
 # QtRemoteObjects
 
-| Class                               | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                               | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                     | X | X | X | X | X | X | X | X | X |
 | QAbstractItemModelReplica           | X | X | X | X | X | X | X | X | X |
@@ -1515,7 +1515,7 @@
 
 # QtScript
 
-| Class                        | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                        | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_              |   |   |   |   | X | X | X | X |   |
 | QScriptClass                 |   |   |   |   | X | X | X | X |   |
@@ -1534,14 +1534,14 @@
 
 # QtScriptTools
 
-| Class                 | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                 | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_       |   |   |   |   | X | X | X | X |   |
 | QScriptEngineDebugger |   |   |   |   | X | X | X | X |   |
 
 # QtScxml
 
-| Class                            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                  |   |   |   |   | X | X | X | X | X |
 | QIntList                         |   |   |   |   |   |   |   |   | X |
@@ -1562,7 +1562,7 @@
 
 # QtSensors
 
-| Class                         | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                         | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_               | X | X | X | X | X | X | X | X | X |
 | QAccelerometer                | X | X | X | X | X | X | X | X | X |
@@ -1638,7 +1638,7 @@
 
 # QtSerialBus
 
-| Class                        | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                        | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_              |   |   |   |   |   |   |   |   | X |
 | QCanBus                      |   |   |   |   |   |   |   |   | X |
@@ -1663,7 +1663,7 @@
 
 # QtSerialPort
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ | X | X | X | X |   | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -1672,7 +1672,7 @@
 
 # QtSpatialAudio
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   | X |   |   |   |   | X |
 | QAmbientSound   |   |   |   | X |   |   |   |   | X |
@@ -1684,7 +1684,7 @@
 
 # QtSql
 
-| Class                    | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                    | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_          | X | X | X | X | X | X | X | X | X |
 | QIntList                 |   |   |   |   |   |   |   |   | X |
@@ -1706,7 +1706,7 @@
 
 # QtStateMachine
 
-| Class                 | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                 | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_       |   |   |   |   |   |   |   |   | X |
 | QAbstractState        |   |   |   |   |   |   |   |   | X |
@@ -1723,7 +1723,7 @@
 
 # QtSvg
 
-| Class            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_  | X | X | X | X | X | X | X | X | X |
 | QGraphicsSvgItem | X | X | X |   | X | X | X | X |   |
@@ -1735,7 +1735,7 @@
 
 # QtSvgWidgets
 
-| Class            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_  |   |   |   | X |   |   |   |   | X |
 | QGraphicsSvgItem |   |   |   | X |   |   |   |   | X |
@@ -1744,7 +1744,7 @@
 
 # QtTest
 
-| Class                    | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                    | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_          | X | X | X | X | X | X | X | X | X |
 | QAbstractItemModelTester | X | X | X | X |   |   |   |   | X |
@@ -1754,7 +1754,7 @@
 
 # QtTextToSpeech
 
-| Class               | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class               | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_     |   | X | X | X | X | X | X | X | X |
 | QIntList            |   |   |   |   |   |   |   |   | X |
@@ -1764,7 +1764,7 @@
 
 # QtUiTools
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | QIntList        |   |   |   |   |   |   |   |   | X |
@@ -1773,7 +1773,7 @@
 
 # QtWebChannel
 
-| Class                        | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                        | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_              | X | X | X | X | X | X | X | X | X |
 | QIntList                     |   |   |   |   |   |   |   |   | X |
@@ -1782,14 +1782,14 @@
 
 # QtWebEngine
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X |   |
 | QtWebEngine     |   |   |   |   | X | X | X | X |   |
 
 # QtWebEngineCore
 
-| Class                                    | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                                    | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                          |   |   |   |   | X | X | X | X | X |
 | QIntList                                 |   |   |   |   |   |   |   |   | X |
@@ -1825,7 +1825,7 @@
 
 # QtWebEngineQuick
 
-| Class                  | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                  | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_        |   |   |   |   |   |   |   |   | X |
 | QIntList               |   |   |   |   |   |   |   |   | X |
@@ -1834,7 +1834,7 @@
 
 # QtWebEngineWidgets
 
-| Class                       | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                       | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_             |   |   |   |   | X | X | X | X | X |
 | QIntList                    |   |   |   |   |   |   |   |   | X |
@@ -1853,7 +1853,7 @@
 
 # QtWebSockets
 
-| Class                       | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                       | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_             | X | X | X | X | X | X | X | X | X |
 | QIntList                    |   |   |   |   |   |   |   |   | X |
@@ -1866,7 +1866,7 @@
 
 # QtWidgets
 
-| Class                          | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                          | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                | X | X | X | X | X | X | X | X | X |
 | QAbstractButton                | X | X | X | X | X | X | X | X | X |
@@ -2085,7 +2085,7 @@
 
 # QtWinExtras
 
-| Class                       | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                       | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_             | X | X | X |   | X | X | X | X |   |
 | QWinColorizationChangeEvent |   |   |   |   | X | X | X | X |   |
@@ -2102,7 +2102,7 @@
 
 # QtXml
 
-| Class                     | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                     | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_           | X | X | X | X | X | X | X | X | X |
 | QDomAttr                  | X | X | X | X | X | X | X | X | X |
@@ -2140,7 +2140,7 @@
 
 # QtXmlPatterns
 
-| Class                   | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                   | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_         | X | X | X |   | X | X | X | X |   |
 | QAbstractMessageHandler | X | X | X |   | X | X | X | X |   |
@@ -2162,28 +2162,28 @@
 
 # _QOpenGLFunctions_2_0
 
-| Class                | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_      | X | X | X |   |   |   |   |   |   |
 | QOpenGLFunctions_2_0 | X | X | X |   |   |   |   |   |   |
 
 # _QOpenGLFunctions_2_1
 
-| Class                | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_      | X | X | X |   |   |   |   |   |   |
 | QOpenGLFunctions_2_1 | X | X | X |   |   |   |   |   |   |
 
 # _QOpenGLFunctions_4_1_Core
 
-| Class                     | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                     | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_           | X | X | X |   |   |   |   |   |   |
 | QOpenGLFunctions_4_1_Core | X | X | X |   |   |   |   |   |   |
 
 # _config
 
-| Class                      | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                      | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_            |   |   |   |   | X | X | X | X | X |
 | built_modules              |   |   |   |   | X | X | X | X | X |
@@ -2194,7 +2194,7 @@
 
 # _git_pyside_version
 
-| Class                    | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                    | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_          |   |   |   |   | X | X | X | X | X |
 | major_version            |   |   |   |   | X | X | X | X | X |
@@ -2206,7 +2206,7 @@
 
 # lupdate
 
-| Class            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_  |   |   |   | X |   |   |   |   |   |
 | designer_source  |   |   |   | X |   |   |   |   |   |
@@ -2220,7 +2220,7 @@
 
 # pylupdate
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ | X | X | X |   |   |   |   |   |   |
 | MetaTranslator  | X | X | X |   |   |   |   |   |   |
@@ -2231,7 +2231,7 @@
 
 # pylupdate_main
 
-| Class            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_  | X | X | X |   |   |   |   |   |   |
 | MetaTranslator   | X | X | X |   |   |   |   |   |   |
@@ -2253,7 +2253,7 @@
 
 # pyrcc
 
-| Class                              | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                              | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                    | X | X | X |   |   |   |   |   |   |
 | CONSTANT_COMPRESSLEVEL_DEFAULT     | X | X | X |   |   |   |   |   |   |
@@ -2262,7 +2262,7 @@
 
 # pyrcc_main
 
-| Class                              | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                              | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_                    | X | X | X |   |   |   |   |   |   |
 | CONSTANT_COMPRESSLEVEL_DEFAULT     | X | X | X |   |   |   |   |   |   |
@@ -2282,7 +2282,7 @@
 
 # scripts
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | deploy          |   |   |   |   |   |   |   |   | X |
@@ -2296,7 +2296,7 @@
 
 # sip
 
-| Class                  | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class                  | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_        | X | X | X | X |   |   |   |   |   |
 | SIP_ABI_VERSION        |   | X | X | X |   |   |   |   |   |
@@ -2328,7 +2328,7 @@
 
 # support
 
-| Class           | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class           | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_ |   |   |   |   | X | X | X | X | X |
 | VoidPtr         |   |   |   |   | X | X | X | X | X |
@@ -2339,7 +2339,7 @@
 
 # uic
 
-| Class            | PyQt5 5.13.2 py 3.7.9 | PyQt5 5.15.11 py 3.10.11 | PyQt5 5.15.11 py 3.9.13 | PyQt6 6.7.1 py 3.11.9 | PySide2 5.12.6 py 3.7.9 | PySide2 5.15.2.1 py 3.10.11 | PySide2 5.15.2.1 py 3.7.9 | PySide2 5.15.2.1 py 3.9.13 | PySide6 6.5.3 py 3.11.9 |
+| Class            | PyQt5 5.13.2 py-3.7.9 | PyQt5 5.15.11 py-3.10.11 | PyQt5 5.15.11 py-3.9.13 | PyQt6 6.7.1 py-3.11.9 | PySide2 5.12.6 py-3.7.9 | PySide2 5.15.2.1 py-3.10.11 | PySide2 5.15.2.1 py-3.7.9 | PySide2 5.15.2.1 py-3.9.13 | PySide6 6.5.3 py-3.11.9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _module exists_  | X | X | X | X |   |   |   |   |   |
 | Compiler         | X | X | X | X |   |   |   |   |   |
